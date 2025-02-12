@@ -12,3 +12,5 @@
     - add a link in the old index page that refers to the new
     - rename the old index page as "index-vanilla.html"
     - stop updating vanilla index
+
+_**NOTE: This page is no longer being update, please go to the project page to view the latest to-dos.**_
